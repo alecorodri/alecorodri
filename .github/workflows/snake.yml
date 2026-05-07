@@ -26,9 +26,10 @@ jobs:
           fetch-depth: 0
 
       - name: generate snake.svg
-        uses: Platane/snk/svg-only@v2
+        uses: Platane/snk/svg-only@v3
         with:
           github_user_name: alecorodri
+          github_token: ${{ secrets.GITHUB_TOKEN }}
           outputs: snake.svg
 
       - name: commit and push snake.svg
