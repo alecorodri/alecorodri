@@ -42,7 +42,7 @@
 
 <br clear="both">
 
-<img src="https://github.com/alecorodri/alecorodri/blob/output/snake.svg" alt="Snake animation" />
+<img src="https://raw.githubusercontent.com/alecorodri/alecorodri/output/snake.svg" alt="Snake animation" />
 
 ###
 
