@@ -29,18 +29,20 @@ jobs:
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: alecorodri
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          outputs: snake.svg
+          github_token: ${{ secrets.SNAKE_GITHUB_TOKEN || secrets.GITHUB_TOKEN }}
+          outputs: |
+            github-snake.svg?palette=github-light
+            github-snake-dark.svg?palette=github-dark
 
       - name: commit and push snake.svg
         run: |
-          if git diff --quiet -- snake.svg; then
-            echo "snake.svg is already up to date"
+          if git diff --quiet -- github-snake.svg github-snake-dark.svg; then
+            echo "snake SVG files are already up to date"
             exit 0
           fi
 
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add snake.svg
-          git commit -m "Update snake.svg"
+          git add github-snake.svg github-snake-dark.svg
+          git commit -m "Update snake animation"
           git push origin HEAD:output
