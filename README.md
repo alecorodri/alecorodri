@@ -12,7 +12,7 @@
 
 ## I'm systems engineering student at CUJAE 💚, I also love the development of mobile applications, desing and tech world 👨🏻‍💻
 
-### You can contact me at:  aleco.rodri.dev@proton.me
+### You can contact me at:  aleco.rodri.dev@gmail.com
 
 ## Learning step by step 🌱
 
