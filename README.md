@@ -10,7 +10,7 @@
 
 </h1>
 
-## I'm systems engineering student at CUJAE 💚, I also love the development of mobile applications, desing and tech world 👨🏻‍💻
+## I'm systems engineering at CUJAE 💚, I also love the development of mobile applications, desing and tech world 👨🏻‍💻
 
 ### You can contact me at:  aleco.rodri.dev@gmail.com
 
