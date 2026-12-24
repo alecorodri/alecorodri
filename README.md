@@ -43,9 +43,9 @@
 <br clear="both">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alecorodri/alecorodri/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/alecorodri/alecorodri/output/github-snake.svg" />
-  <img src="https://raw.githubusercontent.com/alecorodri/alecorodri/output/github-snake.svg" alt="Snake animation" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alecorodri/alecorodri/main/assets/bird-bugs-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/alecorodri/alecorodri/main/assets/bird-bugs.svg" />
+  <img src="https://raw.githubusercontent.com/alecorodri/alecorodri/main/assets/bird-bugs.svg" alt="8-bit bird eating one bug per day with contributions in 2026" width="960" />
 </picture>
 
 ###
