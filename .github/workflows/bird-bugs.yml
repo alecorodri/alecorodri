@@ -1,0 +1,92 @@
+name: Refresh bird bugs animation
+
+on:
+  schedule:
+    # Every day at 00:00 UTC (19:00 in Havana, UTC-5).
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/**"
+      - ".github/workflows/bird-bugs.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: bird-bugs
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch the contribution calendar
+        env:
+          # A token that can see the private repositories keeps the yearly
+          # total of the calendar complete (2,242 in 2026).  Without it the
+          # public calendar HTML is used instead.
+          GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.SNAKE_GITHUB_TOKEN || secrets.GITHUB_TOKEN }}
+        run: python3 scripts/fetch_contributions.py
+
+      - name: Check the contribution calendar
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+
+          files = sorted(Path("data").glob("contributions-*.json"))
+          if not files:
+              raise SystemExit("contributions calendar was not generated")
+          doc = json.loads(files[-1].read_text(encoding="utf-8"))
+          active = sum(1 for v in (doc.get("by_day") or {}).values() if v)
+          print(f"{files[-1].name}: source={doc.get('source')} "
+                f"total={doc.get('total_contributions')} active_days={active}")
+          if doc.get("source") != "graphql" or not doc.get("restricted_contributions"):
+              print("::warning::private contributions are not visible with the "
+                    "current token; configure PROFILE_TOKEN (read access) so the "
+                    "calendar keeps the full yearly total")
+          PY
+
+      - name: Render the bird bugs scene
+        run: python3 scripts/build_bird_bugs.py --data-dir data --out-dir assets
+
+      - name: Validate the generated SVG
+        run: |
+          python3 - <<'PY'
+          import xml.etree.ElementTree as ET
+          from pathlib import Path
+
+          files = sorted(Path("assets").glob("bird-bugs*.svg"))
+          if not files:
+              raise SystemExit("no SVG generated")
+          for path in files:
+              root = ET.parse(path).getroot()
+              size = path.stat().st_size
+              print(f"{path.name}: {size / 1024:.1f} kB, "
+                    f"{len(list(root.iter()))} elements")
+              if size > 4_000_000:
+                  raise SystemExit(f"{path.name} is too big to commit")
+          PY
+
+      - name: Commit the refreshed animation
+        run: |
+          git add assets
+          if git diff --cached --quiet; then
+            echo "animation is already up to date"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore(profile): refresh bird bugs animation $(date -u +%Y-%m-%d)"
+          git push
