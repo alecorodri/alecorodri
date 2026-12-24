@@ -1,0 +1,452 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="500" viewBox="0 0 960 500" role="img" aria-labelledby="t d" shape-rendering="crispEdges" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace">
+<title id="t">Cazador de bugs 2026</title>
+<desc id="d">Un ave de 8 bits come un bug por cada dia con contribuciones de 2026 (187 dias, 2242 commits) sobre la cuadricula del calendario de GitHub. Al terminar, la escena se repite.</desc>
+<defs>
+<g id="bug1"><rect x="2" y="0" width="1" height="1" fill="#0C0A09"/><rect x="5" y="0" width="1" height="1" fill="#0C0A09"/><rect x="1" y="1" width="2" height="1" fill="#0C0A09"/><rect x="3" y="1" width="2" height="1" fill="#FCA5A5"/><rect x="5" y="1" width="2" height="1" fill="#0C0A09"/><rect x="0" y="2" width="1" height="1" fill="#0C0A09"/><rect x="1" y="2" width="6" height="1" fill="#FCA5A5"/><rect x="7" y="2" width="1" height="1" fill="#0C0A09"/><rect x="0" y="3" width="1" height="1" fill="#0C0A09"/><rect x="1" y="3" width="1" height="1" fill="#FCA5A5"/><rect x="2" y="3" width="1" height="1" fill="#B91C1C"/><rect x="3" y="3" width="2" height="1" fill="#FCA5A5"/><rect x="5" y="3" width="1" height="1" fill="#B91C1C"/><rect x="6" y="3" width="1" height="1" fill="#FCA5A5"/><rect x="7" y="3" width="1" height="1" fill="#0C0A09"/><rect x="0" y="4" width="1" height="1" fill="#0C0A09"/><rect x="1" y="4" width="6" height="1" fill="#FCA5A5"/><rect x="7" y="4" width="1" height="1" fill="#0C0A09"/><rect x="1" y="5" width="6" height="1" fill="#0C0A09"/><rect x="1" y="6" width="1" height="1" fill="#0C0A09"/><rect x="3" y="6" width="2" height="1" fill="#0C0A09"/><rect x="6" y="6" width="1" height="1" fill="#0C0A09"/></g>
+<g id="bug2"><rect x="2" y="0" width="1" height="1" fill="#0C0A09"/><rect x="5" y="0" width="1" height="1" fill="#0C0A09"/><rect x="1" y="1" width="2" height="1" fill="#0C0A09"/><rect x="3" y="1" width="2" height="1" fill="#F87171"/><rect x="5" y="1" width="2" height="1" fill="#0C0A09"/><rect x="0" y="2" width="1" height="1" fill="#0C0A09"/><rect x="1" y="2" width="6" height="1" fill="#F87171"/><rect x="7" y="2" width="1" height="1" fill="#0C0A09"/><rect x="0" y="3" width="1" height="1" fill="#0C0A09"/><rect x="1" y="3" width="1" height="1" fill="#F87171"/><rect x="2" y="3" width="1" height="1" fill="#B91C1C"/><rect x="3" y="3" width="2" height="1" fill="#F87171"/><rect x="5" y="3" width="1" height="1" fill="#B91C1C"/><rect x="6" y="3" width="1" height="1" fill="#F87171"/><rect x="7" y="3" width="1" height="1" fill="#0C0A09"/><rect x="0" y="4" width="1" height="1" fill="#0C0A09"/><rect x="1" y="4" width="6" height="1" fill="#F87171"/><rect x="7" y="4" width="1" height="1" fill="#0C0A09"/><rect x="1" y="5" width="6" height="1" fill="#0C0A09"/><rect x="1" y="6" width="1" height="1" fill="#0C0A09"/><rect x="3" y="6" width="2" height="1" fill="#0C0A09"/><rect x="6" y="6" width="1" height="1" fill="#0C0A09"/></g>
+<g id="bug3"><rect x="2" y="0" width="1" height="1" fill="#0C0A09"/><rect x="5" y="0" width="1" height="1" fill="#0C0A09"/><rect x="1" y="1" width="2" height="1" fill="#0C0A09"/><rect x="3" y="1" width="2" height="1" fill="#EF4444"/><rect x="5" y="1" width="2" height="1" fill="#0C0A09"/><rect x="0" y="2" width="1" height="1" fill="#0C0A09"/><rect x="1" y="2" width="6" height="1" fill="#EF4444"/><rect x="7" y="2" width="1" height="1" fill="#0C0A09"/><rect x="0" y="3" width="1" height="1" fill="#0C0A09"/><rect x="1" y="3" width="1" height="1" fill="#EF4444"/><rect x="2" y="3" width="1" height="1" fill="#B91C1C"/><rect x="3" y="3" width="2" height="1" fill="#EF4444"/><rect x="5" y="3" width="1" height="1" fill="#B91C1C"/><rect x="6" y="3" width="1" height="1" fill="#EF4444"/><rect x="7" y="3" width="1" height="1" fill="#0C0A09"/><rect x="0" y="4" width="1" height="1" fill="#0C0A09"/><rect x="1" y="4" width="6" height="1" fill="#EF4444"/><rect x="7" y="4" width="1" height="1" fill="#0C0A09"/><rect x="1" y="5" width="6" height="1" fill="#0C0A09"/><rect x="1" y="6" width="1" height="1" fill="#0C0A09"/><rect x="3" y="6" width="2" height="1" fill="#0C0A09"/><rect x="6" y="6" width="1" height="1" fill="#0C0A09"/></g>
+<g id="bug4"><rect x="2" y="0" width="1" height="1" fill="#0C0A09"/><rect x="5" y="0" width="1" height="1" fill="#0C0A09"/><rect x="1" y="1" width="2" height="1" fill="#0C0A09"/><rect x="3" y="1" width="2" height="1" fill="#DC2626"/><rect x="5" y="1" width="2" height="1" fill="#0C0A09"/><rect x="0" y="2" width="1" height="1" fill="#0C0A09"/><rect x="1" y="2" width="6" height="1" fill="#DC2626"/><rect x="7" y="2" width="1" height="1" fill="#0C0A09"/><rect x="0" y="3" width="1" height="1" fill="#0C0A09"/><rect x="1" y="3" width="1" height="1" fill="#DC2626"/><rect x="2" y="3" width="1" height="1" fill="#B91C1C"/><rect x="3" y="3" width="2" height="1" fill="#DC2626"/><rect x="5" y="3" width="1" height="1" fill="#B91C1C"/><rect x="6" y="3" width="1" height="1" fill="#DC2626"/><rect x="7" y="3" width="1" height="1" fill="#0C0A09"/><rect x="0" y="4" width="1" height="1" fill="#0C0A09"/><rect x="1" y="4" width="6" height="1" fill="#DC2626"/><rect x="7" y="4" width="1" height="1" fill="#0C0A09"/><rect x="1" y="5" width="6" height="1" fill="#0C0A09"/><rect x="1" y="6" width="1" height="1" fill="#0C0A09"/><rect x="3" y="6" width="2" height="1" fill="#0C0A09"/><rect x="6" y="6" width="1" height="1" fill="#0C0A09"/></g>
+<g id="bird-body"><rect x="6" y="0" width="6" height="1" fill="#38BDF8"/><rect x="4" y="1" width="10" height="1" fill="#38BDF8"/><rect x="3" y="2" width="7" height="1" fill="#38BDF8"/><rect x="10" y="2" width="1" height="1" fill="#E0F2FE"/><rect x="11" y="2" width="1" height="1" fill="#0F172A"/><rect x="12" y="2" width="2" height="1" fill="#38BDF8"/><rect x="3" y="3" width="7" height="1" fill="#38BDF8"/><rect x="10" y="3" width="1" height="1" fill="#E0F2FE"/><rect x="11" y="3" width="1" height="1" fill="#0F172A"/><rect x="12" y="3" width="2" height="1" fill="#38BDF8"/><rect x="3" y="4" width="11" height="1" fill="#38BDF8"/><rect x="14" y="4" width="1" height="1" fill="#F59E0B"/><rect x="2" y="5" width="1" height="1" fill="#0284C7"/><rect x="3" y="5" width="11" height="1" fill="#38BDF8"/><rect x="14" y="5" width="2" height="1" fill="#F59E0B"/><rect x="2" y="6" width="2" height="1" fill="#0284C7"/><rect x="4" y="6" width="10" height="1" fill="#38BDF8"/><rect x="2" y="7" width="3" height="1" fill="#0284C7"/><rect x="5" y="7" width="8" height="1" fill="#38BDF8"/><rect x="3" y="8" width="3" height="1" fill="#0284C7"/><rect x="6" y="8" width="6" height="1" fill="#38BDF8"/><rect x="4" y="9" width="2" height="1" fill="#0284C7"/><rect x="6" y="9" width="5" height="1" fill="#E0F2FE"/><rect x="5" y="10" width="5" height="1" fill="#E0F2FE"/><rect x="5" y="11" width="1" height="1" fill="#F59E0B"/><rect x="9" y="11" width="1" height="1" fill="#F59E0B"/></g>
+<g id="bird-wing"><rect x="1" y="0" width="4" height="1" fill="#0369A1"/><rect x="0" y="1" width="7" height="1" fill="#0369A1"/><rect x="0" y="2" width="7" height="1" fill="#0369A1"/><rect x="1" y="3" width="5" height="1" fill="#0369A1"/><rect x="2" y="4" width="3" height="1" fill="#0369A1"/></g>
+<g id="tuft"><rect x="1" y="0" width="1" height="1" fill="#10B981"/><rect x="0" y="1" width="1" height="1" fill="#10B981"/><rect x="2" y="1" width="1" height="1" fill="#10B981"/></g>
+<g id="cloud"><rect x="2" y="0" width="4" height="1" fill="#134E4A"/><rect x="1" y="1" width="6" height="1" fill="#134E4A"/><rect x="0" y="2" width="8" height="1" fill="#134E4A"/></g>
+<g id="tree"><rect x="8" y="1" width="4" height="1" fill="#065F46"/><rect x="5" y="2" width="10" height="1" fill="#065F46"/><rect x="3" y="3" width="14" height="1" fill="#065F46"/><rect x="2" y="4" width="4" height="1" fill="#065F46"/><rect x="6" y="4" width="7" height="1" fill="#047857"/><rect x="13" y="4" width="5" height="1" fill="#065F46"/><rect x="2" y="5" width="3" height="1" fill="#065F46"/><rect x="5" y="5" width="1" height="1" fill="#047857"/><rect x="6" y="5" width="4" height="1" fill="#10B981"/><rect x="10" y="5" width="4" height="1" fill="#047857"/><rect x="14" y="5" width="4" height="1" fill="#065F46"/><rect x="1" y="6" width="3" height="1" fill="#065F46"/><rect x="4" y="6" width="1" height="1" fill="#047857"/><rect x="5" y="6" width="6" height="1" fill="#10B981"/><rect x="11" y="6" width="4" height="1" fill="#047857"/><rect x="15" y="6" width="4" height="1" fill="#065F46"/><rect x="1" y="7" width="2" height="1" fill="#065F46"/><rect x="3" y="7" width="2" height="1" fill="#047857"/><rect x="5" y="7" width="6" height="1" fill="#10B981"/><rect x="11" y="7" width="5" height="1" fill="#047857"/><rect x="16" y="7" width="3" height="1" fill="#065F46"/><rect x="0" y="8" width="3" height="1" fill="#065F46"/><rect x="3" y="8" width="3" height="1" fill="#047857"/><rect x="6" y="8" width="5" height="1" fill="#10B981"/><rect x="11" y="8" width="5" height="1" fill="#047857"/><rect x="16" y="8" width="4" height="1" fill="#065F46"/><rect x="0" y="9" width="3" height="1" fill="#065F46"/><rect x="3" y="9" width="4" height="1" fill="#047857"/><rect x="7" y="9" width="2" height="1" fill="#10B981"/><rect x="9" y="9" width="7" height="1" fill="#047857"/><rect x="16" y="9" width="4" height="1" fill="#065F46"/><rect x="0" y="10" width="3" height="1" fill="#065F46"/><rect x="3" y="10" width="13" height="1" fill="#047857"/><rect x="16" y="10" width="4" height="1" fill="#065F46"/><rect x="1" y="11" width="3" height="1" fill="#065F46"/><rect x="4" y="11" width="11" height="1" fill="#047857"/><rect x="15" y="11" width="4" height="1" fill="#065F46"/><rect x="1" y="12" width="4" height="1" fill="#065F46"/><rect x="5" y="12" width="9" height="1" fill="#047857"/><rect x="14" y="12" width="5" height="1" fill="#065F46"/><rect x="2" y="13" width="4" height="1" fill="#065F46"/><rect x="6" y="13" width="7" height="1" fill="#047857"/><rect x="13" y="13" width="5" height="1" fill="#065F46"/><rect x="2" y="14" width="7" height="1" fill="#065F46"/><rect x="9" y="14" width="1" height="1" fill="#047857"/><rect x="10" y="14" width="8" height="1" fill="#065F46"/><rect x="3" y="15" width="14" height="1" fill="#065F46"/><rect x="5" y="16" width="3" height="1" fill="#065F46"/><rect x="8" y="16" width="4" height="1" fill="#3F2410"/><rect x="12" y="16" width="3" height="1" fill="#065F46"/><rect x="8" y="17" width="4" height="1" fill="#3F2410"/><rect x="8" y="18" width="2" height="1" fill="#3F2410"/><rect x="10" y="18" width="2" height="1" fill="#5A3518"/><rect x="8" y="19" width="2" height="1" fill="#3F2410"/><rect x="10" y="19" width="2" height="1" fill="#5A3518"/><rect x="8" y="20" width="2" height="1" fill="#3F2410"/><rect x="10" y="20" width="2" height="1" fill="#5A3518"/><rect x="8" y="21" width="2" height="1" fill="#3F2410"/><rect x="10" y="21" width="2" height="1" fill="#5A3518"/><rect x="7" y="22" width="3" height="1" fill="#3F2410"/><rect x="10" y="22" width="2" height="1" fill="#5A3518"/><rect x="12" y="22" width="1" height="1" fill="#3F2410"/><rect x="7" y="23" width="3" height="1" fill="#3F2410"/><rect x="10" y="23" width="2" height="1" fill="#5A3518"/><rect x="12" y="23" width="1" height="1" fill="#3F2410"/><rect x="8" y="24" width="2" height="1" fill="#3F2410"/><rect x="10" y="24" width="2" height="1" fill="#5A3518"/></g>
+</defs>
+<defs>
+<pattern id="checker" width="24" height="24" patternUnits="userSpaceOnUse"><rect x="0" y="0" width="12" height="12" fill="#053F32"/><rect x="12" y="12" width="12" height="12" fill="#053F32"/></pattern>
+<g id="far-tree"><rect x="8" y="1" width="4" height="1" fill="#065F46"/><rect x="5" y="2" width="10" height="1" fill="#065F46"/><rect x="3" y="3" width="14" height="1" fill="#065F46"/><rect x="2" y="4" width="4" height="1" fill="#065F46"/><rect x="6" y="4" width="7" height="1" fill="#065F46"/><rect x="13" y="4" width="5" height="1" fill="#065F46"/><rect x="2" y="5" width="3" height="1" fill="#065F46"/><rect x="5" y="5" width="1" height="1" fill="#065F46"/><rect x="6" y="5" width="4" height="1" fill="#065F46"/><rect x="10" y="5" width="4" height="1" fill="#065F46"/><rect x="14" y="5" width="4" height="1" fill="#065F46"/><rect x="1" y="6" width="3" height="1" fill="#065F46"/><rect x="4" y="6" width="1" height="1" fill="#065F46"/><rect x="5" y="6" width="6" height="1" fill="#065F46"/><rect x="11" y="6" width="4" height="1" fill="#065F46"/><rect x="15" y="6" width="4" height="1" fill="#065F46"/><rect x="1" y="7" width="2" height="1" fill="#065F46"/><rect x="3" y="7" width="2" height="1" fill="#065F46"/><rect x="5" y="7" width="6" height="1" fill="#065F46"/><rect x="11" y="7" width="5" height="1" fill="#065F46"/><rect x="16" y="7" width="3" height="1" fill="#065F46"/><rect x="0" y="8" width="3" height="1" fill="#065F46"/><rect x="3" y="8" width="3" height="1" fill="#065F46"/><rect x="6" y="8" width="5" height="1" fill="#065F46"/><rect x="11" y="8" width="5" height="1" fill="#065F46"/><rect x="16" y="8" width="4" height="1" fill="#065F46"/><rect x="0" y="9" width="3" height="1" fill="#065F46"/><rect x="3" y="9" width="4" height="1" fill="#065F46"/><rect x="7" y="9" width="2" height="1" fill="#065F46"/><rect x="9" y="9" width="7" height="1" fill="#065F46"/><rect x="16" y="9" width="4" height="1" fill="#065F46"/><rect x="0" y="10" width="3" height="1" fill="#065F46"/><rect x="3" y="10" width="13" height="1" fill="#065F46"/><rect x="16" y="10" width="4" height="1" fill="#065F46"/><rect x="1" y="11" width="3" height="1" fill="#065F46"/><rect x="4" y="11" width="11" height="1" fill="#065F46"/><rect x="15" y="11" width="4" height="1" fill="#065F46"/><rect x="1" y="12" width="4" height="1" fill="#065F46"/><rect x="5" y="12" width="9" height="1" fill="#065F46"/><rect x="14" y="12" width="5" height="1" fill="#065F46"/><rect x="2" y="13" width="4" height="1" fill="#065F46"/><rect x="6" y="13" width="7" height="1" fill="#065F46"/><rect x="13" y="13" width="5" height="1" fill="#065F46"/><rect x="2" y="14" width="7" height="1" fill="#065F46"/><rect x="9" y="14" width="1" height="1" fill="#065F46"/><rect x="10" y="14" width="8" height="1" fill="#065F46"/><rect x="3" y="15" width="14" height="1" fill="#065F46"/><rect x="5" y="16" width="3" height="1" fill="#065F46"/><rect x="8" y="16" width="4" height="1" fill="#3F2410"/><rect x="12" y="16" width="3" height="1" fill="#065F46"/><rect x="8" y="17" width="4" height="1" fill="#3F2410"/><rect x="8" y="18" width="2" height="1" fill="#3F2410"/><rect x="10" y="18" width="2" height="1" fill="#3F2410"/><rect x="8" y="19" width="2" height="1" fill="#3F2410"/><rect x="10" y="19" width="2" height="1" fill="#3F2410"/><rect x="8" y="20" width="2" height="1" fill="#3F2410"/><rect x="10" y="20" width="2" height="1" fill="#3F2410"/><rect x="8" y="21" width="2" height="1" fill="#3F2410"/><rect x="10" y="21" width="2" height="1" fill="#3F2410"/><rect x="7" y="22" width="3" height="1" fill="#3F2410"/><rect x="10" y="22" width="2" height="1" fill="#3F2410"/><rect x="12" y="22" width="1" height="1" fill="#3F2410"/><rect x="7" y="23" width="3" height="1" fill="#3F2410"/><rect x="10" y="23" width="2" height="1" fill="#3F2410"/><rect x="12" y="23" width="1" height="1" fill="#3F2410"/><rect x="8" y="24" width="2" height="1" fill="#3F2410"/><rect x="10" y="24" width="2" height="1" fill="#3F2410"/></g>
+</defs>
+<style>.sway{animation:sway 6s steps(1,end) infinite}@keyframes sway{0%,100%{transform:translateX(0px)}25%{transform:translateX(2px)}50%{transform:translateX(0px)}75%{transform:translateX(-2px)}}.wing{animation:flap 0.258s steps(1,end) infinite}@keyframes flap{0%,100%{transform:translateY(0px)}50%{transform:translateY(-4px)}}.fly{animation:floaty 4s ease-in-out infinite}@keyframes floaty{0%,100%{transform:translate(0px,0px);opacity:.25}50%{transform:translate(3px,-7px);opacity:.95}}</style>
+<rect x="0" y="0" width="960" height="32" fill="#022C22"/>
+<rect x="0" y="32" width="960" height="32" fill="#033428"/>
+<rect x="0" y="64" width="960" height="32" fill="#033D2E"/>
+<rect x="0" y="96" width="960" height="32" fill="#044634"/>
+<rect x="0" y="128" width="960" height="32" fill="#054E3A"/>
+<rect x="0" y="160" width="960" height="32" fill="#055640"/>
+<rect x="0" y="192" width="960" height="32" fill="#065F46"/>
+<rect x="0" y="184" width="16" height="40" fill="#065F46"/>
+<rect x="16" y="184" width="16" height="40" fill="#065F46"/>
+<rect x="32" y="184" width="16" height="40" fill="#065F46"/>
+<rect x="48" y="188" width="16" height="36" fill="#065F46"/>
+<rect x="64" y="188" width="16" height="36" fill="#065F46"/>
+<rect x="80" y="188" width="16" height="36" fill="#065F46"/>
+<rect x="96" y="192" width="16" height="32" fill="#065F46"/>
+<rect x="112" y="192" width="16" height="32" fill="#065F46"/>
+<rect x="128" y="192" width="16" height="32" fill="#065F46"/>
+<rect x="144" y="192" width="16" height="32" fill="#065F46"/>
+<rect x="160" y="192" width="16" height="32" fill="#065F46"/>
+<rect x="176" y="192" width="16" height="32" fill="#065F46"/>
+<rect x="192" y="192" width="16" height="32" fill="#065F46"/>
+<rect x="208" y="192" width="16" height="32" fill="#065F46"/>
+<rect x="224" y="192" width="16" height="32" fill="#065F46"/>
+<rect x="240" y="196" width="16" height="28" fill="#065F46"/>
+<rect x="256" y="200" width="16" height="24" fill="#065F46"/>
+<rect x="272" y="204" width="16" height="20" fill="#065F46"/>
+<rect x="288" y="208" width="16" height="16" fill="#065F46"/>
+<rect x="304" y="212" width="16" height="12" fill="#065F46"/>
+<rect x="320" y="216" width="16" height="8" fill="#065F46"/>
+<rect x="336" y="216" width="16" height="8" fill="#065F46"/>
+<rect x="352" y="216" width="16" height="8" fill="#065F46"/>
+<rect x="368" y="216" width="16" height="8" fill="#065F46"/>
+<rect x="384" y="216" width="16" height="8" fill="#065F46"/>
+<rect x="400" y="216" width="16" height="8" fill="#065F46"/>
+<rect x="416" y="216" width="16" height="8" fill="#065F46"/>
+<rect x="432" y="212" width="16" height="12" fill="#065F46"/>
+<rect x="448" y="208" width="16" height="16" fill="#065F46"/>
+<rect x="464" y="204" width="16" height="20" fill="#065F46"/>
+<rect x="480" y="200" width="16" height="24" fill="#065F46"/>
+<rect x="496" y="200" width="16" height="24" fill="#065F46"/>
+<rect x="512" y="196" width="16" height="28" fill="#065F46"/>
+<rect x="528" y="196" width="16" height="28" fill="#065F46"/>
+<rect x="544" y="196" width="16" height="28" fill="#065F46"/>
+<rect x="560" y="196" width="16" height="28" fill="#065F46"/>
+<rect x="576" y="196" width="16" height="28" fill="#065F46"/>
+<rect x="592" y="196" width="16" height="28" fill="#065F46"/>
+<rect x="608" y="196" width="16" height="28" fill="#065F46"/>
+<rect x="624" y="192" width="16" height="32" fill="#065F46"/>
+<rect x="640" y="192" width="16" height="32" fill="#065F46"/>
+<rect x="656" y="188" width="16" height="36" fill="#065F46"/>
+<rect x="672" y="188" width="16" height="36" fill="#065F46"/>
+<rect x="688" y="184" width="16" height="40" fill="#065F46"/>
+<rect x="704" y="184" width="16" height="40" fill="#065F46"/>
+<rect x="720" y="180" width="16" height="44" fill="#065F46"/>
+<rect x="736" y="180" width="16" height="44" fill="#065F46"/>
+<rect x="752" y="184" width="16" height="40" fill="#065F46"/>
+<rect x="768" y="184" width="16" height="40" fill="#065F46"/>
+<rect x="784" y="188" width="16" height="36" fill="#065F46"/>
+<rect x="800" y="192" width="16" height="32" fill="#065F46"/>
+<rect x="816" y="200" width="16" height="24" fill="#065F46"/>
+<rect x="832" y="204" width="16" height="20" fill="#065F46"/>
+<rect x="848" y="208" width="16" height="16" fill="#065F46"/>
+<rect x="864" y="212" width="16" height="12" fill="#065F46"/>
+<rect x="880" y="212" width="16" height="12" fill="#065F46"/>
+<rect x="896" y="216" width="16" height="8" fill="#065F46"/>
+<rect x="912" y="216" width="16" height="8" fill="#065F46"/>
+<rect x="928" y="216" width="16" height="8" fill="#065F46"/>
+<rect x="944" y="216" width="16" height="8" fill="#065F46"/>
+<rect x="0" y="208" width="16" height="16" fill="#064E3B"/>
+<rect x="16" y="208" width="16" height="16" fill="#064E3B"/>
+<rect x="32" y="208" width="16" height="16" fill="#064E3B"/>
+<rect x="48" y="212" width="16" height="12" fill="#064E3B"/>
+<rect x="64" y="216" width="16" height="8" fill="#064E3B"/>
+<rect x="80" y="220" width="16" height="4" fill="#064E3B"/>
+<rect x="96" y="220" width="16" height="4" fill="#064E3B"/>
+<rect x="112" y="220" width="16" height="4" fill="#064E3B"/>
+<rect x="128" y="220" width="16" height="4" fill="#064E3B"/>
+<rect x="144" y="220" width="16" height="4" fill="#064E3B"/>
+<rect x="160" y="220" width="16" height="4" fill="#064E3B"/>
+<rect x="176" y="220" width="16" height="4" fill="#064E3B"/>
+<rect x="192" y="216" width="16" height="8" fill="#064E3B"/>
+<rect x="208" y="212" width="16" height="12" fill="#064E3B"/>
+<rect x="224" y="212" width="16" height="12" fill="#064E3B"/>
+<rect x="240" y="208" width="16" height="16" fill="#064E3B"/>
+<rect x="256" y="208" width="16" height="16" fill="#064E3B"/>
+<rect x="272" y="208" width="16" height="16" fill="#064E3B"/>
+<rect x="288" y="208" width="16" height="16" fill="#064E3B"/>
+<rect x="304" y="208" width="16" height="16" fill="#064E3B"/>
+<rect x="320" y="208" width="16" height="16" fill="#064E3B"/>
+<rect x="336" y="208" width="16" height="16" fill="#064E3B"/>
+<rect x="352" y="204" width="16" height="20" fill="#064E3B"/>
+<rect x="368" y="204" width="16" height="20" fill="#064E3B"/>
+<rect x="384" y="204" width="16" height="20" fill="#064E3B"/>
+<rect x="400" y="208" width="16" height="16" fill="#064E3B"/>
+<rect x="416" y="208" width="16" height="16" fill="#064E3B"/>
+<rect x="432" y="212" width="16" height="12" fill="#064E3B"/>
+<rect x="448" y="220" width="16" height="4" fill="#064E3B"/>
+<rect x="464" y="220" width="16" height="4" fill="#064E3B"/>
+<rect x="480" y="220" width="16" height="4" fill="#064E3B"/>
+<rect x="496" y="220" width="16" height="4" fill="#064E3B"/>
+<rect x="512" y="220" width="16" height="4" fill="#064E3B"/>
+<rect x="528" y="220" width="16" height="4" fill="#064E3B"/>
+<rect x="544" y="220" width="16" height="4" fill="#064E3B"/>
+<rect x="560" y="220" width="16" height="4" fill="#064E3B"/>
+<rect x="576" y="216" width="16" height="8" fill="#064E3B"/>
+<rect x="592" y="212" width="16" height="12" fill="#064E3B"/>
+<rect x="608" y="212" width="16" height="12" fill="#064E3B"/>
+<rect x="624" y="212" width="16" height="12" fill="#064E3B"/>
+<rect x="640" y="212" width="16" height="12" fill="#064E3B"/>
+<rect x="656" y="212" width="16" height="12" fill="#064E3B"/>
+<rect x="672" y="212" width="16" height="12" fill="#064E3B"/>
+<rect x="688" y="208" width="16" height="16" fill="#064E3B"/>
+<rect x="704" y="208" width="16" height="16" fill="#064E3B"/>
+<rect x="720" y="204" width="16" height="20" fill="#064E3B"/>
+<rect x="736" y="204" width="16" height="20" fill="#064E3B"/>
+<rect x="752" y="204" width="16" height="20" fill="#064E3B"/>
+<rect x="768" y="204" width="16" height="20" fill="#064E3B"/>
+<rect x="784" y="208" width="16" height="16" fill="#064E3B"/>
+<rect x="800" y="212" width="16" height="12" fill="#064E3B"/>
+<rect x="816" y="216" width="16" height="8" fill="#064E3B"/>
+<rect x="832" y="220" width="16" height="4" fill="#064E3B"/>
+<rect x="848" y="220" width="16" height="4" fill="#064E3B"/>
+<rect x="864" y="220" width="16" height="4" fill="#064E3B"/>
+<rect x="880" y="220" width="16" height="4" fill="#064E3B"/>
+<rect x="896" y="220" width="16" height="4" fill="#064E3B"/>
+<rect x="912" y="220" width="16" height="4" fill="#064E3B"/>
+<rect x="928" y="220" width="16" height="4" fill="#064E3B"/>
+<rect x="944" y="216" width="16" height="8" fill="#064E3B"/>
+<rect x="0" y="224" width="960" height="276" fill="#064E3B"/>
+<rect x="0" y="224" width="960" height="32" fill="#047857"/>
+<rect x="0" y="256" width="960" height="244" fill="#053F32" opacity="0.35"/>
+<rect x="0" y="256" width="960" height="244" fill="url(#checker)" opacity="0.18"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(208,228) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(211,239) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(302,243) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(358,237) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(569,228) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(313,242) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(801,229) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(275,239) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(230,237) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(516,234) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(612,233) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(627,231) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(117,244) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(258,235) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(640,241) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(736,229) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(129,231) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(59,239) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(796,229) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(910,236) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(214,233) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(259,236) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(784,246) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(435,239) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(866,230) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(114,239) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(316,229) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(521,237) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(288,242) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(910,229) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(584,245) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(231,235) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(186,236) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(221,229) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(912,287) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(47,288) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(16,287) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(37,438) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(23,342) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(35,362) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(20,310) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(949,463) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(915,357) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(913,458) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(18,335) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(31,446) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(34,378) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(38,461) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(922,405) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(28,301) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(933,373) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(930,356) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(36,332) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(935,352) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(914,317) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(929,402) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(39,461) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(43,423) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(36,407) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(20,289) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(408,463) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(207,462) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(826,465) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(803,469) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(501,466) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(388,465) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(226,469) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(454,466) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(77,464) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(854,468) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(227,465) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(711,463) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(839,465) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(196,466) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(462,468) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(572,468) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(895,463) scale(2)"/>
+<use href="#tuft" xlink:href="#tuft" transform="translate(330,464) scale(2)"/>
+<use href="#far-tree" xlink:href="#far-tree" transform="translate(140,206) scale(2)"/>
+<use href="#far-tree" xlink:href="#far-tree" transform="translate(330,206) scale(2)"/>
+<use href="#far-tree" xlink:href="#far-tree" transform="translate(520,206) scale(2)"/>
+<use href="#far-tree" xlink:href="#far-tree" transform="translate(700,206) scale(2)"/>
+<use href="#far-tree" xlink:href="#far-tree" transform="translate(822,206) scale(2)"/>
+<rect class="fly" x="755" y="188" width="3" height="3" fill="#FEF9C3" style="animation-duration:4.3s;animation-delay:-3.9s"/>
+<rect class="fly" x="69" y="156" width="3" height="3" fill="#FEF9C3" style="animation-duration:3.2s;animation-delay:-1.7s"/>
+<rect class="fly" x="789" y="135" width="3" height="3" fill="#FEF9C3" style="animation-duration:5.6s;animation-delay:-2.3s"/>
+<rect class="fly" x="468" y="110" width="3" height="3" fill="#FEF9C3" style="animation-duration:4.2s;animation-delay:-0.9s"/>
+<rect class="fly" x="669" y="84" width="3" height="3" fill="#FEF9C3" style="animation-duration:3.5s;animation-delay:-3.5s"/>
+<rect class="fly" x="255" y="104" width="3" height="3" fill="#FEF9C3" style="animation-duration:2.8s;animation-delay:-0.5s"/>
+<rect class="fly" x="410" y="118" width="3" height="3" fill="#FEF9C3" style="animation-duration:4.5s;animation-delay:-1.5s"/>
+<rect class="fly" x="899" y="181" width="3" height="3" fill="#FEF9C3" style="animation-duration:5.3s;animation-delay:-1.2s"/>
+<rect class="fly" x="77" y="142" width="3" height="3" fill="#FEF9C3" style="animation-duration:3.0s;animation-delay:-1.8s"/>
+<rect class="fly" x="167" y="72" width="3" height="3" fill="#FEF9C3" style="animation-duration:5.3s;animation-delay:-1.3s"/>
+<rect class="fly" x="390" y="70" width="3" height="3" fill="#FEF9C3" style="animation-duration:4.3s;animation-delay:-0.4s"/>
+<rect class="fly" x="590" y="116" width="3" height="3" fill="#FEF9C3" style="animation-duration:2.6s;animation-delay:-2.7s"/>
+<g transform="translate(468,52)"><animateTransform attributeName="transform" type="translate" values="-90 52;1010 52" dur="94s" begin="0s" repeatCount="indefinite"/><use href="#cloud" xlink:href="#cloud" transform="scale(4)"/></g>
+<g transform="translate(676,104)"><animateTransform attributeName="transform" type="translate" values="-90 104;1010 104" dur="131s" begin="-45s" repeatCount="indefinite"/><use href="#cloud" xlink:href="#cloud" transform="scale(3)"/></g>
+<g transform="translate(356,24)"><animateTransform attributeName="transform" type="translate" values="-90 24;1010 24" dur="112s" begin="-80s" repeatCount="indefinite"/><use href="#cloud" xlink:href="#cloud" transform="scale(3)"/></g>
+<g class="sway" style="animation-duration:7.3s;animation-delay:-1.2s"><use href="#tree" xlink:href="#tree" transform="translate(0,394) scale(3)"/></g>
+<g class="sway" style="animation-duration:8.6s;animation-delay:-3.4s"><use href="#tree" xlink:href="#tree" transform="translate(900,394) scale(3)"/></g>
+<g class="sway" style="animation-duration:6.1s;animation-delay:-2.2s"><use href="#tree" xlink:href="#tree" transform="translate(470,424) scale(2)"/></g>
+<path d="M56 340h14v14h-14z M56 358h14v14h-14z M72 268h14v14h-14z M88 286h14v14h-14z M104 268h14v14h-14z M104 286h14v14h-14z M120 268h14v14h-14z M120 286h14v14h-14z M120 376h14v14h-14z M136 268h14v14h-14z M152 268h14v14h-14z M152 286h14v14h-14z M168 268h14v14h-14z M168 286h14v14h-14z M184 340h14v14h-14z M200 268h14v14h-14z M200 286h14v14h-14z M216 268h14v14h-14z M216 304h14v14h-14z M232 268h14v14h-14z M232 286h14v14h-14z M232 304h14v14h-14z M232 358h14v14h-14z M232 376h14v14h-14z M248 268h14v14h-14z M248 340h14v14h-14z M264 268h14v14h-14z M264 358h14v14h-14z M264 376h14v14h-14z M280 268h14v14h-14z M280 376h14v14h-14z M296 358h14v14h-14z M296 376h14v14h-14z M312 268h14v14h-14z M312 286h14v14h-14z M312 322h14v14h-14z M328 268h14v14h-14z M328 358h14v14h-14z M344 268h14v14h-14z M344 304h14v14h-14z M344 322h14v14h-14z M344 376h14v14h-14z M360 268h14v14h-14z M360 376h14v14h-14z M376 268h14v14h-14z M376 376h14v14h-14z M392 268h14v14h-14z M408 268h14v14h-14z M408 358h14v14h-14z M424 268h14v14h-14z M424 286h14v14h-14z M440 268h14v14h-14z M440 376h14v14h-14z M456 268h14v14h-14z M456 340h14v14h-14z M472 268h14v14h-14z M472 340h14v14h-14z M488 268h14v14h-14z M488 304h14v14h-14z M488 358h14v14h-14z M488 376h14v14h-14z M504 268h14v14h-14z M504 286h14v14h-14z M504 304h14v14h-14z M504 322h14v14h-14z M504 340h14v14h-14z M520 268h14v14h-14z M520 286h14v14h-14z M520 322h14v14h-14z M520 340h14v14h-14z M536 268h14v14h-14z M536 286h14v14h-14z M536 304h14v14h-14z M536 322h14v14h-14z M536 340h14v14h-14z M536 358h14v14h-14z M536 376h14v14h-14z M552 268h14v14h-14z M552 286h14v14h-14z M552 304h14v14h-14z M552 322h14v14h-14z M552 340h14v14h-14z M552 358h14v14h-14z M552 376h14v14h-14z M568 268h14v14h-14z M568 286h14v14h-14z M568 304h14v14h-14z M568 322h14v14h-14z M568 340h14v14h-14z M568 358h14v14h-14z M568 376h14v14h-14z M584 268h14v14h-14z M584 286h14v14h-14z M584 304h14v14h-14z M584 322h14v14h-14z M584 340h14v14h-14z M584 358h14v14h-14z M584 376h14v14h-14z M600 268h14v14h-14z M600 286h14v14h-14z M600 304h14v14h-14z M600 322h14v14h-14z M600 340h14v14h-14z M600 358h14v14h-14z M600 376h14v14h-14z M616 268h14v14h-14z M616 286h14v14h-14z M616 304h14v14h-14z M616 322h14v14h-14z M616 340h14v14h-14z M616 358h14v14h-14z M616 376h14v14h-14z M632 268h14v14h-14z M632 286h14v14h-14z M632 304h14v14h-14z M632 322h14v14h-14z M632 340h14v14h-14z M632 358h14v14h-14z M632 376h14v14h-14z M648 268h14v14h-14z M648 340h14v14h-14z M648 376h14v14h-14z M664 268h14v14h-14z M664 286h14v14h-14z M664 304h14v14h-14z M664 322h14v14h-14z M664 340h14v14h-14z M664 376h14v14h-14z M680 268h14v14h-14z M680 304h14v14h-14z M680 322h14v14h-14z M680 340h14v14h-14z M680 358h14v14h-14z M680 376h14v14h-14z M696 268h14v14h-14z M696 286h14v14h-14z M696 304h14v14h-14z M696 376h14v14h-14z M712 322h14v14h-14z M712 358h14v14h-14z M712 376h14v14h-14z M744 304h14v14h-14z M744 322h14v14h-14z M744 340h14v14h-14z M744 358h14v14h-14z M744 376h14v14h-14z M760 268h14v14h-14z M760 286h14v14h-14z M760 376h14v14h-14z M792 268h14v14h-14z M792 322h14v14h-14z M792 358h14v14h-14z M792 376h14v14h-14z M808 268h14v14h-14z M808 286h14v14h-14z M808 304h14v14h-14z M808 322h14v14h-14z M808 340h14v14h-14z M808 358h14v14h-14z M808 376h14v14h-14z M824 268h14v14h-14z M824 286h14v14h-14z M824 304h14v14h-14z M824 322h14v14h-14z M824 340h14v14h-14z M824 376h14v14h-14z M840 268h14v14h-14z M840 286h14v14h-14z M856 304h14v14h-14z M856 322h14v14h-14z M856 376h14v14h-14z M872 358h14v14h-14z M872 376h14v14h-14z M888 268h14v14h-14z M888 286h14v14h-14z M888 304h14v14h-14z M888 322h14v14h-14z M888 340h14v14h-14z" fill="#0F766E" opacity="0.22"/>
+<path d="M56 376h14v14h-14z M72 286h14v14h-14z M72 304h14v14h-14z M72 322h14v14h-14z M72 340h14v14h-14z M72 358h14v14h-14z M72 376h14v14h-14z M88 268h14v14h-14z M88 304h14v14h-14z M88 322h14v14h-14z M88 340h14v14h-14z M88 358h14v14h-14z M88 376h14v14h-14z M104 304h14v14h-14z M104 322h14v14h-14z M104 340h14v14h-14z M104 358h14v14h-14z M104 376h14v14h-14z M120 304h14v14h-14z M120 322h14v14h-14z M120 340h14v14h-14z M120 358h14v14h-14z M136 286h14v14h-14z M136 304h14v14h-14z M136 322h14v14h-14z M136 340h14v14h-14z M136 358h14v14h-14z M136 376h14v14h-14z M152 304h14v14h-14z M152 322h14v14h-14z M152 340h14v14h-14z M152 358h14v14h-14z M152 376h14v14h-14z M168 304h14v14h-14z M168 322h14v14h-14z M168 340h14v14h-14z M168 358h14v14h-14z M168 376h14v14h-14z M184 268h14v14h-14z M184 286h14v14h-14z M184 304h14v14h-14z M184 322h14v14h-14z M184 358h14v14h-14z M184 376h14v14h-14z M200 304h14v14h-14z M200 322h14v14h-14z M200 340h14v14h-14z M200 358h14v14h-14z M200 376h14v14h-14z M216 286h14v14h-14z M216 322h14v14h-14z M216 340h14v14h-14z M216 358h14v14h-14z M216 376h14v14h-14z M232 322h14v14h-14z M232 340h14v14h-14z M248 286h14v14h-14z M248 304h14v14h-14z M248 322h14v14h-14z M248 358h14v14h-14z M248 376h14v14h-14z M264 286h14v14h-14z M264 304h14v14h-14z M264 322h14v14h-14z M264 340h14v14h-14z M280 286h14v14h-14z M280 304h14v14h-14z M280 322h14v14h-14z M280 340h14v14h-14z M280 358h14v14h-14z M296 268h14v14h-14z M296 286h14v14h-14z M296 304h14v14h-14z M296 322h14v14h-14z M296 340h14v14h-14z M312 304h14v14h-14z M312 340h14v14h-14z M312 358h14v14h-14z M312 376h14v14h-14z M328 286h14v14h-14z M328 304h14v14h-14z M328 322h14v14h-14z M328 340h14v14h-14z M328 376h14v14h-14z M344 286h14v14h-14z M344 340h14v14h-14z M344 358h14v14h-14z M360 286h14v14h-14z M360 304h14v14h-14z M360 322h14v14h-14z M360 340h14v14h-14z M360 358h14v14h-14z M376 286h14v14h-14z M376 304h14v14h-14z M376 322h14v14h-14z M376 340h14v14h-14z M376 358h14v14h-14z M392 286h14v14h-14z M392 304h14v14h-14z M392 322h14v14h-14z M392 340h14v14h-14z M392 358h14v14h-14z M392 376h14v14h-14z M408 286h14v14h-14z M408 304h14v14h-14z M408 322h14v14h-14z M408 340h14v14h-14z M408 376h14v14h-14z M424 304h14v14h-14z M424 322h14v14h-14z M424 340h14v14h-14z M424 358h14v14h-14z M424 376h14v14h-14z M440 286h14v14h-14z M440 304h14v14h-14z M440 322h14v14h-14z M440 340h14v14h-14z M440 358h14v14h-14z M456 286h14v14h-14z M456 304h14v14h-14z M456 322h14v14h-14z M456 358h14v14h-14z M456 376h14v14h-14z M472 286h14v14h-14z M472 304h14v14h-14z M472 322h14v14h-14z M472 358h14v14h-14z M472 376h14v14h-14z M488 286h14v14h-14z M488 322h14v14h-14z M488 340h14v14h-14z M504 358h14v14h-14z M504 376h14v14h-14z M520 304h14v14h-14z M520 358h14v14h-14z M520 376h14v14h-14z M648 286h14v14h-14z M648 304h14v14h-14z M648 322h14v14h-14z M648 358h14v14h-14z M664 358h14v14h-14z M680 286h14v14h-14z M696 322h14v14h-14z M696 340h14v14h-14z M696 358h14v14h-14z M712 268h14v14h-14z M712 286h14v14h-14z M712 304h14v14h-14z M712 340h14v14h-14z M728 268h14v14h-14z M728 286h14v14h-14z M728 304h14v14h-14z M728 322h14v14h-14z M728 340h14v14h-14z M728 358h14v14h-14z M728 376h14v14h-14z M744 268h14v14h-14z M744 286h14v14h-14z M760 304h14v14h-14z M760 322h14v14h-14z M760 340h14v14h-14z M760 358h14v14h-14z M776 268h14v14h-14z M776 286h14v14h-14z M776 304h14v14h-14z M776 322h14v14h-14z M776 340h14v14h-14z M776 358h14v14h-14z M776 376h14v14h-14z M792 286h14v14h-14z M792 304h14v14h-14z M792 340h14v14h-14z M824 358h14v14h-14z M840 304h14v14h-14z M840 322h14v14h-14z M840 340h14v14h-14z M840 358h14v14h-14z M840 376h14v14h-14z M856 268h14v14h-14z M856 286h14v14h-14z M856 340h14v14h-14z M856 358h14v14h-14z M872 268h14v14h-14z M872 286h14v14h-14z M872 304h14v14h-14z M872 322h14v14h-14z M872 340h14v14h-14z" fill="#022C22" opacity="0.55"/>
+<use href="#bug2" xlink:href="#bug2" transform="translate(56,376) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.021576" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug3" xlink:href="#bug3" transform="translate(72,286) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.033758" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug3" xlink:href="#bug3" transform="translate(72,304) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.036624" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug1" xlink:href="#bug1" transform="translate(72,322) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.039490" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug1" xlink:href="#bug1" transform="translate(72,340) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.042356" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug1" xlink:href="#bug1" transform="translate(72,358) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.045222" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug2" xlink:href="#bug2" transform="translate(72,376) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.048088" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug1" xlink:href="#bug1" transform="translate(88,268) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.060986" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug2" xlink:href="#bug2" transform="translate(88,304) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.064855" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug2" xlink:href="#bug2" transform="translate(88,322) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.067722" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug2" xlink:href="#bug2" transform="translate(88,340) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.070588" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug2" xlink:href="#bug2" transform="translate(88,358) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.073454" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug2" xlink:href="#bug2" transform="translate(88,376) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.076320" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug1" xlink:href="#bug1" transform="translate(104,304) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.087785" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug2" xlink:href="#bug2" transform="translate(104,322) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.090651" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug3" xlink:href="#bug3" transform="translate(104,340) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.093517" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug4" xlink:href="#bug4" transform="translate(104,358) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.096383" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug3" xlink:href="#bug3" transform="translate(104,376) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.099249" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug3" xlink:href="#bug3" transform="translate(120,304) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.110714" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug3" xlink:href="#bug3" transform="translate(120,322) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.113580" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug2" xlink:href="#bug2" transform="translate(120,340) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.116446" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug3" xlink:href="#bug3" transform="translate(120,358) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.119312" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug3" xlink:href="#bug3" transform="translate(136,286) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.130777" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug1" xlink:href="#bug1" transform="translate(136,304) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.133643" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug1" xlink:href="#bug1" transform="translate(136,322) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.136509" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug3" xlink:href="#bug3" transform="translate(136,340) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.139376" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug1" xlink:href="#bug1" transform="translate(136,358) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.142242" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug2" xlink:href="#bug2" transform="translate(136,376) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.145108" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug4" xlink:href="#bug4" transform="translate(152,304) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.156573" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug1" xlink:href="#bug1" transform="translate(152,322) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.159439" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug1" xlink:href="#bug1" transform="translate(152,340) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.162305" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug1" xlink:href="#bug1" transform="translate(152,358) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.165171" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug4" xlink:href="#bug4" transform="translate(152,376) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.168037" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug3" xlink:href="#bug3" transform="translate(168,304) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.179502" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug3" xlink:href="#bug3" transform="translate(168,322) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.182368" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug4" xlink:href="#bug4" transform="translate(168,340) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.185234" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug4" xlink:href="#bug4" transform="translate(168,358) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.188100" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug4" xlink:href="#bug4" transform="translate(168,376) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.190966" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug1" xlink:href="#bug1" transform="translate(184,268) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.203864" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug3" xlink:href="#bug3" transform="translate(184,286) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.206730" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug2" xlink:href="#bug2" transform="translate(184,304) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.209596" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug1" xlink:href="#bug1" transform="translate(184,322) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.212463" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug4" xlink:href="#bug4" transform="translate(184,358) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.216332" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug2" xlink:href="#bug2" transform="translate(184,376) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.219198" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug2" xlink:href="#bug2" transform="translate(200,304) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.230663" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug4" xlink:href="#bug4" transform="translate(200,322) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.233529" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug2" xlink:href="#bug2" transform="translate(200,340) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.236395" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug2" xlink:href="#bug2" transform="translate(200,358) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.239261" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug3" xlink:href="#bug3" transform="translate(200,376) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.242127" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug3" xlink:href="#bug3" transform="translate(216,286) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.254309" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug2" xlink:href="#bug2" transform="translate(216,322) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.258178" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug3" xlink:href="#bug3" transform="translate(216,340) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.261044" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug3" xlink:href="#bug3" transform="translate(216,358) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.263910" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug2" xlink:href="#bug2" transform="translate(216,376) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.266776" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug2" xlink:href="#bug2" transform="translate(232,322) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.277524" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug3" xlink:href="#bug3" transform="translate(232,340) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.280391" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug1" xlink:href="#bug1" transform="translate(248,286) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.291139" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug2" xlink:href="#bug2" transform="translate(248,304) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.294005" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug4" xlink:href="#bug4" transform="translate(248,322) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.296871" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug1" xlink:href="#bug1" transform="translate(248,358) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.300740" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug1" xlink:href="#bug1" transform="translate(248,376) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.303606" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug1" xlink:href="#bug1" transform="translate(264,286) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.315788" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug1" xlink:href="#bug1" transform="translate(264,304) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.318654" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug1" xlink:href="#bug1" transform="translate(264,322) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.321520" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug1" xlink:href="#bug1" transform="translate(264,340) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.324386" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug3" xlink:href="#bug3" transform="translate(280,286) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.335134" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug1" xlink:href="#bug1" transform="translate(280,304) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.338000" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug1" xlink:href="#bug1" transform="translate(280,322) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.340867" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug1" xlink:href="#bug1" transform="translate(280,340) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.343733" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug3" xlink:href="#bug3" transform="translate(280,358) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.346599" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug1" xlink:href="#bug1" transform="translate(296,268) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.358780" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug1" xlink:href="#bug1" transform="translate(296,286) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.361646" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug1" xlink:href="#bug1" transform="translate(296,304) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.364512" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug1" xlink:href="#bug1" transform="translate(296,322) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.367379" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug1" xlink:href="#bug1" transform="translate(296,340) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.370245" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug3" xlink:href="#bug3" transform="translate(312,304) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.380276" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug2" xlink:href="#bug2" transform="translate(312,340) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.384146" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug4" xlink:href="#bug4" transform="translate(312,358) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.387012" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug2" xlink:href="#bug2" transform="translate(312,376) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.389878" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug2" xlink:href="#bug2" transform="translate(328,286) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.402059" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug4" xlink:href="#bug4" transform="translate(328,304) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.404925" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug4" xlink:href="#bug4" transform="translate(328,322) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.407791" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug4" xlink:href="#bug4" transform="translate(328,340) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.410658" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug3" xlink:href="#bug3" transform="translate(328,376) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.414527" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug3" xlink:href="#bug3" transform="translate(344,286) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.426708" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug4" xlink:href="#bug4" transform="translate(344,340) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.431581" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug4" xlink:href="#bug4" transform="translate(344,358) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.434447" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug1" xlink:href="#bug1" transform="translate(360,286) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.445911" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug1" xlink:href="#bug1" transform="translate(360,304) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.448777" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug2" xlink:href="#bug2" transform="translate(360,322) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.451644" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug4" xlink:href="#bug4" transform="translate(360,340) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.454510" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug4" xlink:href="#bug4" transform="translate(360,358) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.457376" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug3" xlink:href="#bug3" transform="translate(376,286) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.468841" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug4" xlink:href="#bug4" transform="translate(376,304) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.471707" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug4" xlink:href="#bug4" transform="translate(376,322) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.474573" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug1" xlink:href="#bug1" transform="translate(376,340) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.477439" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug1" xlink:href="#bug1" transform="translate(376,358) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.480305" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug1" xlink:href="#bug1" transform="translate(392,286) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.491770" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug1" xlink:href="#bug1" transform="translate(392,304) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.494636" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug3" xlink:href="#bug3" transform="translate(392,322) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.497502" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug2" xlink:href="#bug2" transform="translate(392,340) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.500368" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug4" xlink:href="#bug4" transform="translate(392,358) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.503235" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug3" xlink:href="#bug3" transform="translate(392,376) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.506101" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug1" xlink:href="#bug1" transform="translate(408,286) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.518282" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug4" xlink:href="#bug4" transform="translate(408,304) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.521148" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug3" xlink:href="#bug3" transform="translate(408,322) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.524014" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug4" xlink:href="#bug4" transform="translate(408,340) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.526880" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug2" xlink:href="#bug2" transform="translate(408,376) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.530750" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug4" xlink:href="#bug4" transform="translate(424,304) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.542214" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug4" xlink:href="#bug4" transform="translate(424,322) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.545080" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug3" xlink:href="#bug3" transform="translate(424,340) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.547947" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug1" xlink:href="#bug1" transform="translate(424,358) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.550813" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug2" xlink:href="#bug2" transform="translate(424,376) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.553679" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug4" xlink:href="#bug4" transform="translate(440,286) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.565860" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug4" xlink:href="#bug4" transform="translate(440,304) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.568726" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug4" xlink:href="#bug4" transform="translate(440,322) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.571592" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug4" xlink:href="#bug4" transform="translate(440,340) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.574459" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug3" xlink:href="#bug3" transform="translate(440,358) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.577325" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug4" xlink:href="#bug4" transform="translate(456,286) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.588789" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug2" xlink:href="#bug2" transform="translate(456,304) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.591656" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug4" xlink:href="#bug4" transform="translate(456,322) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.594522" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug4" xlink:href="#bug4" transform="translate(456,358) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.598391" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug4" xlink:href="#bug4" transform="translate(456,376) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.601257" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug4" xlink:href="#bug4" transform="translate(472,286) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.613438" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug4" xlink:href="#bug4" transform="translate(472,304) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.616305" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug3" xlink:href="#bug3" transform="translate(472,322) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.619171" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug3" xlink:href="#bug3" transform="translate(472,358) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.623040" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug3" xlink:href="#bug3" transform="translate(472,376) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.625906" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug1" xlink:href="#bug1" transform="translate(488,286) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.638087" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug3" xlink:href="#bug3" transform="translate(488,322) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.641957" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug3" xlink:href="#bug3" transform="translate(488,340) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.644823" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug3" xlink:href="#bug3" transform="translate(504,358) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.654138" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug3" xlink:href="#bug3" transform="translate(504,376) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.657004" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug1" xlink:href="#bug1" transform="translate(520,304) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.668469" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug3" xlink:href="#bug3" transform="translate(520,358) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.673341" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug3" xlink:href="#bug3" transform="translate(520,376) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.676207" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug1" xlink:href="#bug1" transform="translate(648,286) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.688388" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug1" xlink:href="#bug1" transform="translate(648,304) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.691255" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug2" xlink:href="#bug2" transform="translate(648,322) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.694121" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug2" xlink:href="#bug2" transform="translate(648,358) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.697990" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug4" xlink:href="#bug4" transform="translate(664,358) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.706589" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug2" xlink:href="#bug2" transform="translate(680,286) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.718053" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug2" xlink:href="#bug2" transform="translate(696,322) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.728085" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug4" xlink:href="#bug4" transform="translate(696,340) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.730951" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug2" xlink:href="#bug2" transform="translate(696,358) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.733817" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug1" xlink:href="#bug1" transform="translate(712,268) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.745998" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug2" xlink:href="#bug2" transform="translate(712,286) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.748864" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug4" xlink:href="#bug4" transform="translate(712,304) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.751731" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug4" xlink:href="#bug4" transform="translate(712,340) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.755600" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug1" xlink:href="#bug1" transform="translate(728,268) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.767065" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug1" xlink:href="#bug1" transform="translate(728,286) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.769931" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug3" xlink:href="#bug3" transform="translate(728,304) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.772797" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug4" xlink:href="#bug4" transform="translate(728,322) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.775663" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug2" xlink:href="#bug2" transform="translate(728,340) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.778529" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug1" xlink:href="#bug1" transform="translate(728,358) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.781395" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug2" xlink:href="#bug2" transform="translate(728,376) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.784261" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug4" xlink:href="#bug4" transform="translate(744,268) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.797159" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug2" xlink:href="#bug2" transform="translate(744,286) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.800025" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug1" xlink:href="#bug1" transform="translate(760,304) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.809340" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug4" xlink:href="#bug4" transform="translate(760,322) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.812207" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug3" xlink:href="#bug3" transform="translate(760,340) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.815073" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug1" xlink:href="#bug1" transform="translate(760,358) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.817939" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug1" xlink:href="#bug1" transform="translate(776,268) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.830120" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug3" xlink:href="#bug3" transform="translate(776,286) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.832986" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug1" xlink:href="#bug1" transform="translate(776,304) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.835852" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug1" xlink:href="#bug1" transform="translate(776,322) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.838719" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug1" xlink:href="#bug1" transform="translate(776,340) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.841585" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug3" xlink:href="#bug3" transform="translate(776,358) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.844451" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug1" xlink:href="#bug1" transform="translate(776,376) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.847317" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug2" xlink:href="#bug2" transform="translate(792,286) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.859498" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug1" xlink:href="#bug1" transform="translate(792,304) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.862364" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug1" xlink:href="#bug1" transform="translate(792,340) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.866234" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug1" xlink:href="#bug1" transform="translate(824,358) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.875549" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug1" xlink:href="#bug1" transform="translate(840,304) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.886297" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug2" xlink:href="#bug2" transform="translate(840,322) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.889163" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug4" xlink:href="#bug4" transform="translate(840,340) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.892029" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug4" xlink:href="#bug4" transform="translate(840,358) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.894895" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug1" xlink:href="#bug1" transform="translate(840,376) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.897761" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug3" xlink:href="#bug3" transform="translate(856,268) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.910659" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug1" xlink:href="#bug1" transform="translate(856,286) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.913525" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug3" xlink:href="#bug3" transform="translate(856,340) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.918398" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug1" xlink:href="#bug1" transform="translate(856,358) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.921264" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug4" xlink:href="#bug4" transform="translate(872,268) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.933445" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug3" xlink:href="#bug3" transform="translate(872,286) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.936311" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug2" xlink:href="#bug2" transform="translate(872,304) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.939177" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug4" xlink:href="#bug4" transform="translate(872,322) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.942044" dur="60.000s" repeatCount="indefinite"/></use>
+<use href="#bug1" xlink:href="#bug1" transform="translate(872,340) scale(2)"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.944910" dur="60.000s" repeatCount="indefinite"/></use>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.970000;0.998000;1" dur="60.000s" repeatCount="indefinite"/><text x="480" y="114" text-anchor="middle" font-size="30" font-weight="800" letter-spacing="2" fill="#FDE68A" stroke="#01261C" stroke-width="8" paint-order="stroke">&#161;NIVEL COMPLETADO!</text><text x="480" y="142" text-anchor="middle" font-size="13" fill="#ECFDF5" stroke="#01261C" stroke-width="5" paint-order="stroke">2,242 commits</text></g>
+<g transform="translate(47,392)">
+<animateTransform attributeName="transform" type="translate" keyTimes="0;0.020000;0.032181;0.035047;0.037913;0.040780;0.043646;0.046512;0.059410;0.063279;0.066145;0.069011;0.071877;0.074744;0.086208;0.089074;0.091941;0.094807;0.097673;0.109138;0.112004;0.114870;0.117736;0.129201;0.132067;0.134933;0.137799;0.140665;0.143531;0.154996;0.157862;0.160728;0.163595;0.166461;0.177925;0.180792;0.183658;0.186524;0.189390;0.202288;0.205154;0.208020;0.210886;0.214756;0.217622;0.229086;0.231953;0.234819;0.237685;0.240551;0.252732;0.256601;0.259468;0.262334;0.265200;0.275948;0.278814;0.289562;0.292428;0.295295;0.299164;0.302030;0.314211;0.317077;0.319944;0.322810;0.333558;0.336424;0.339290;0.342156;0.345023;0.357204;0.360070;0.362936;0.365802;0.368668;0.378700;0.382569;0.385435;0.388302;0.400483;0.403349;0.406215;0.409081;0.412950;0.425132;0.430004;0.432870;0.444335;0.447201;0.450067;0.452933;0.455800;0.467264;0.470130;0.472997;0.475863;0.478729;0.490193;0.493060;0.495926;0.498792;0.501658;0.504524;0.516705;0.519572;0.522438;0.525304;0.529173;0.540638;0.543504;0.546370;0.549236;0.552103;0.564284;0.567150;0.570016;0.572882;0.575748;0.587213;0.590079;0.592945;0.596815;0.599681;0.611862;0.614728;0.617594;0.621464;0.624330;0.636511;0.640380;0.643246;0.652561;0.655428;0.666892;0.671765;0.674631;0.686812;0.689678;0.692544;0.696414;0.705012;0.716477;0.726508;0.729375;0.732241;0.744422;0.747288;0.750154;0.754023;0.765488;0.768354;0.771220;0.774087;0.776953;0.779819;0.782685;0.795583;0.798449;0.807764;0.810630;0.813496;0.816362;0.828544;0.831410;0.834276;0.837142;0.840008;0.842874;0.845741;0.857922;0.860788;0.864657;0.873972;0.884720;0.887587;0.890453;0.893319;0.896185;0.909083;0.911949;0.916821;0.919688;0.931869;0.934735;0.937601;0.940467;0.943333;0.970000;1" values="-60 348;47 392;63 302;63 320;63 338;63 356;63 374;63 392;79 284;79 320;79 338;79 356;79 374;79 392;95 320;95 338;95 356;95 374;95 392;111 320;111 338;111 356;111 374;127 302;127 320;127 338;127 356;127 374;127 392;143 320;143 338;143 356;143 374;143 392;159 320;159 338;159 356;159 374;159 392;175 284;175 302;175 320;175 338;175 374;175 392;191 320;191 338;191 356;191 374;191 392;207 302;207 338;207 356;207 374;207 392;223 338;223 356;239 302;239 320;239 338;239 374;239 392;255 302;255 320;255 338;255 356;271 302;271 320;271 338;271 356;271 374;287 284;287 302;287 320;287 338;287 356;303 320;303 356;303 374;303 392;319 302;319 320;319 338;319 356;319 392;335 302;335 356;335 374;351 302;351 320;351 338;351 356;351 374;367 302;367 320;367 338;367 356;367 374;383 302;383 320;383 338;383 356;383 374;383 392;399 302;399 320;399 338;399 356;399 392;415 320;415 338;415 356;415 374;415 392;431 302;431 320;431 338;431 356;431 374;447 302;447 320;447 338;447 374;447 392;463 302;463 320;463 338;463 374;463 392;479 302;479 338;479 356;495 374;495 392;511 320;511 374;511 392;639 302;639 320;639 338;639 374;655 374;671 302;687 338;687 356;687 374;703 284;703 302;703 320;703 356;719 284;719 302;719 320;719 338;719 356;719 374;719 392;735 284;735 302;751 320;751 338;751 356;751 374;767 284;767 302;767 320;767 338;767 356;767 374;767 392;783 302;783 320;783 356;815 374;831 320;831 338;831 356;831 374;831 392;847 284;847 302;847 356;847 374;863 284;863 302;863 320;863 338;863 356;1012 252;1012 252" dur="60.000s" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="0.172s" repeatCount="indefinite"/><g transform="translate(-17,-24) scale(2)"><use href="#bird-body" xlink:href="#bird-body"/><g class="wing"><use href="#bird-wing" xlink:href="#bird-wing" transform="translate(3,3)"/></g></g></g></g>
+<rect x="20" y="14" width="174" height="38" fill="#01261C" opacity="0.86" stroke="#0F766E" stroke-width="1.5"/>
+<text x="36" y="39" font-size="15" font-weight="800" letter-spacing="1.6" fill="#ECFDF5">2,242 commits</text>
+<rect x="24" y="476" width="912" height="10" fill="#022C22" opacity="0.85"/>
+<rect x="25" y="477" width="1" height="8" fill="#FDE047"><animate attributeName="width" calcMode="discrete" values="0;4.9;9.7;14.6;19.5;24.3;29.2;34.1;38.9;43.8;48.7;53.5;58.4;63.3;68.1;73.0;77.9;82.7;87.6;92.5;97.3;102.2;107.1;111.9;116.8;121.7;126.5;131.4;136.3;141.1;146.0;150.9;155.7;160.6;165.5;170.3;175.2;180.1;184.9;189.8;194.7;199.5;204.4;209.3;214.1;219.0;223.9;228.7;233.6;238.4;243.3;248.2;253.0;257.9;262.8;267.6;272.5;277.4;282.2;287.1;292.0;296.8;301.7;306.6;311.4;316.3;321.2;326.0;330.9;335.8;340.6;345.5;350.4;355.2;360.1;365.0;369.8;374.7;379.6;384.4;389.3;394.2;399.0;403.9;408.8;413.6;418.5;423.4;428.2;433.1;438.0;442.8;447.7;452.6;457.4;462.3;467.2;472.0;476.9;481.8;486.6;491.5;496.4;501.2;506.1;511.0;515.8;520.7;525.6;530.4;535.3;540.2;545.0;549.9;554.8;559.6;564.5;569.4;574.2;579.1;584.0;588.8;593.7;598.6;603.4;608.3;613.2;618.0;622.9;627.8;632.6;637.5;642.4;647.2;652.1;657.0;661.8;666.7;671.6;676.4;681.3;686.1;691.0;695.9;700.7;705.6;710.5;715.3;720.2;725.1;729.9;734.8;739.7;744.5;749.4;754.3;759.1;764.0;768.9;773.7;778.6;783.5;788.3;793.2;798.1;802.9;807.8;812.7;817.5;822.4;827.3;832.1;837.0;841.9;846.7;851.6;856.5;861.3;866.2;871.1;875.9;880.8;885.7;890.5;895.4;900.3;905.1;910.0" keyTimes="0;0.021576;0.033758;0.036624;0.039490;0.042356;0.045222;0.048088;0.060986;0.064855;0.067722;0.070588;0.073454;0.076320;0.087785;0.090651;0.093517;0.096383;0.099249;0.110714;0.113580;0.116446;0.119312;0.130777;0.133643;0.136509;0.139376;0.142242;0.145108;0.156573;0.159439;0.162305;0.165171;0.168037;0.179502;0.182368;0.185234;0.188100;0.190966;0.203864;0.206730;0.209596;0.212463;0.216332;0.219198;0.230663;0.233529;0.236395;0.239261;0.242127;0.254309;0.258178;0.261044;0.263910;0.266776;0.277524;0.280391;0.291139;0.294005;0.296871;0.300740;0.303606;0.315788;0.318654;0.321520;0.324386;0.335134;0.338000;0.340867;0.343733;0.346599;0.358780;0.361646;0.364512;0.367379;0.370245;0.380276;0.384146;0.387012;0.389878;0.402059;0.404925;0.407791;0.410658;0.414527;0.426708;0.431581;0.434447;0.445911;0.448777;0.451644;0.454510;0.457376;0.468841;0.471707;0.474573;0.477439;0.480305;0.491770;0.494636;0.497502;0.500368;0.503235;0.506101;0.518282;0.521148;0.524014;0.526880;0.530750;0.542214;0.545080;0.547947;0.550813;0.553679;0.565860;0.568726;0.571592;0.574459;0.577325;0.588789;0.591656;0.594522;0.598391;0.601257;0.613438;0.616305;0.619171;0.623040;0.625906;0.638087;0.641957;0.644823;0.654138;0.657004;0.668469;0.673341;0.676207;0.688388;0.691255;0.694121;0.697990;0.706589;0.718053;0.728085;0.730951;0.733817;0.745998;0.748864;0.751731;0.755600;0.767065;0.769931;0.772797;0.775663;0.778529;0.781395;0.784261;0.797159;0.800025;0.809340;0.812207;0.815073;0.817939;0.830120;0.832986;0.835852;0.838719;0.841585;0.844451;0.847317;0.859498;0.862364;0.866234;0.875549;0.886297;0.889163;0.892029;0.894895;0.897761;0.910659;0.913525;0.918398;0.921264;0.933445;0.936311;0.939177;0.942044;0.944910" dur="60.000s" repeatCount="indefinite"/></rect>
+<rect x="2" y="2" width="956" height="496" fill="none" stroke="#022C22" stroke-width="4"/>
+<rect x="6" y="6" width="948" height="488" fill="none" stroke="#065F46" stroke-width="2" opacity="0.7"/>
+</svg>
